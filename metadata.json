@@ -1,0 +1,6 @@
+{
+  "name": "Atmospheric Effects",
+  "description": "An interactive presentation interface with elegant animated snowflake and balloon atmospheric effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
